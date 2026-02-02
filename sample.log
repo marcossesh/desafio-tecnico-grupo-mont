@@ -1,0 +1,11 @@
+2026-02-01T10:00:01Z method=GET path=/quote status=200 latency_ms=120
+2026-02-01T10:00:02Z method=POST path=/proposal status=502 latency_ms=2100
+2026-02-01T10:00:03Z method=GET path=/quote status=500 latency_ms=1800
+2026-02-01T10:00:04Z method=GET path=/home status=200 latency_ms=50
+2026-02-01T10:00:05Z method=GET path=/quote status=200 latency_ms=130
+2026-02-01T10:00:06Z method=POST path=/auth status=401 latency_ms=80
+2026-02-01T10:00:07Z method=POST path=/proposal status=201 latency_ms=400
+2026-02-01T10:00:08Z method=GET path=/quote status=503 latency_ms=2500
+2026-02-01T10:00:09Z method=GET path=/dashboard status=200 latency_ms=200
+2026-02-01T10:00:10Z method=POST path=/proposal status=400 latency_ms=100
+2026-02-01T10:00:11Z method=GET path=/health status=200 latency_ms=10
